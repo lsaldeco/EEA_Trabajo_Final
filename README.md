@@ -1,8 +1,4 @@
-# EEA_Trabajo_Final
-README
- · MD
-Predicción conforme aplicada a la temperatura máxima de verano en Córdoba
-
+# EEA_Trabajo_Final: Predicción conforme aplicada a la temperatura máxima de verano en Córdoba 
 Trabajo final de Enfoque Estadístico del Aprendizaje. Autores: Laura Aldeco y Ernesto Petino.
 
 Una serie de videos tutoriales que explican la predicción conforme (conformal prediction), un método para construir intervalos de predicción con cobertura garantizada para cualquier modelo, sin suponer una distribución para los errores. El método se aplica a un caso real: pronosticar la temperatura máxima (Tmax) del día siguiente en Córdoba, Argentina, durante el verano (diciembre a febrero).
