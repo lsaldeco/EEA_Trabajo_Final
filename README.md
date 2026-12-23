@@ -15,13 +15,6 @@ Modelo: regresión lineal (OLS).
 Intervalo: split conformal con error absoluto (mismo ancho todos los días).
 Datos: ERA5 a través de la API histórica de Open-Meteo. El script descarga los datos la primera vez (unos segundos por punto) y los guarda en CSV.
 
-Requisitos: requests, pandas, numpy, statsmodels, scikit-learn, matplotlib. Para el mapa: pyshp.
-
-bash
-pip install requests pandas numpy statsmodels scikit-learn matplotlib pyshp
-python pc_base_entorno.py
-python mapa_puntos.py
-
 Si la API de Open-Meteo responde con error 429 (límite de uso), esperar unos minutos y volver a correr: los puntos ya descargados quedan guardados.
 
 Parte 2: versión variantes
